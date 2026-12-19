@@ -43,4 +43,4 @@
 
 ## 许可
 
-MIT License，见 [LICENSE](LICENSE)。可以自由使用、修改、商用，保留许可声明即可。
+PolyForm Noncommercial License 1.0.0，见 [LICENSE](LICENSE)。仅限非商业用途：个人学习、送人、改着玩可以；禁止商用、售卖、用于收费服务。
